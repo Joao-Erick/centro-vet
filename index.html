@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Centro Veterinário Dr. Caio César | Clínica veterinária em Arcoverde (PE)</title>
+<meta name="description" content="Consultas, cirurgias, raio-x, ultrassonografia, internamento, vacinas e urgência veterinária em Arcoverde (PE). Atendimento com o Dr. Caio César, agendamento pelo WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#123a78">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Centro Veterinário Dr. Caio César · Arcoverde (PE)">
+<meta property="og:description" content="Consultas, cirurgias, raio-x, ultrassom, internamento e urgência para o seu pet. Prévia do site criada pela Byte &amp; Forma.">
+<meta property="og:url" content="https://centrovet-previa.byteeforma.workers.dev/">
+<meta property="og:image" content="https://centrovet-previa.byteeforma.workers.dev/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fontes/poppins-bold.woff" as="font" type="font/woff" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VeterinaryCare","name":"Centro Veterinário Dr. Caio César","image":"https://centrovet-previa.byteeforma.workers.dev/img/og.jpg","telephone":"+55 87 99637-5116","address":{"@type":"PostalAddress","streetAddress":"R. Leonardo José Guimarães","addressLocality":"Arcoverde","addressRegion":"PE","postalCode":"56506-210","addressCountry":"BR"},"geo":{"@type":"GeoCoordinates","latitude":-8.4213182,"longitude":-37.0520424},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"08:00","closes":"18:00"}],"sameAs":["https://www.instagram.com/centroveterinario.arcoverde/"]}</script>
+<style>
+@font-face{font-family:"Poppins";src:url(fontes/poppins-medium.woff) format("woff");font-weight:500;font-display:swap}
+@font-face{font-family:"Poppins";src:url(fontes/poppins-bold.woff) format("woff");font-weight:600 700;font-display:swap}
+@font-face{font-family:"Inter";src:url(fontes/inter-400.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:"Inter";src:url(fontes/inter-500.woff) format("woff");font-weight:500;font-display:swap}
+@font-face{font-family:"Inter";src:url(fontes/inter-600.woff) format("woff");font-weight:600 700;font-display:swap}
+:root{--marinho:#123a78;--noite:#0b2552;--azul:#1f6fc5;--celeste:#4aa8e8;--ceu:#eaf4fc;--ceu2:#d6eafa;--branco:#fff;--fundo:#f7fafd;--texto:#16243a;--suave:#516079;--linha:#dde6f0;--alerta:#e0453a;--titulo:"Poppins","Inter",system-ui,sans-serif;--sans:"Inter",system-ui,sans-serif;--r:20px;--max:1160px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--sans);color:var(--texto);background:var(--fundo);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 24px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--celeste);outline-offset:3px}
+.previa{background:var(--noite);color:#dbe6f5;font-size:13px;text-align:center;padding:8px 16px}
+.previa b{color:var(--celeste);font-weight:600}
+/* cabeçalho */
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--linha)}
+.topo{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo img{height:52px;width:auto}
+.logo span{border-left:1px solid var(--linha);padding-left:12px;font-size:12px;line-height:1.35;color:var(--suave)}
+.logo span b{display:block;color:var(--marinho);font-weight:600;font-size:13px}
+nav{display:flex;align-items:center;gap:26px;font-size:15px;font-weight:500}
+nav a{text-decoration:none;color:var(--suave)}
+nav a:hover{color:var(--marinho)}
+.botao{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--azul);color:#fff;text-decoration:none;font-family:var(--titulo);font-weight:600;font-size:15px;padding:14px 24px;border-radius:999px;transition:background .2s,transform .2s}
+.botao:hover{background:var(--marinho);transform:translateY(-1px)}
+.botao svg{width:20px;height:20px;fill:currentColor;flex:none}
+.botao.contorno{background:transparent;color:var(--marinho);box-shadow:inset 0 0 0 1.5px var(--marinho)}
+.botao.contorno:hover{background:var(--marinho);color:#fff}
+.botao.urg{background:var(--alerta)}
+.botao.urg:hover{background:#c13328}
+nav .botao{color:#fff;padding:11px 20px;font-size:14px}
+/* hero */
+.hero{padding:64px 0 84px;background:radial-gradient(900px 520px at 85% 30%,var(--ceu) 0,transparent 70%);overflow:hidden}
+.hero-grade{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.rotulo{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--azul)}
+.rotulo:before{content:"";width:22px;height:2px;background:var(--celeste)}
+h1{font-family:var(--titulo);font-weight:700;font-size:clamp(2.3rem,4.8vw,3.7rem);line-height:1.08;letter-spacing:-.025em;color:var(--marinho);margin:18px 0 20px;text-wrap:balance}
+h1 em,h2 em{font-style:normal;color:var(--celeste)}
+.lead{font-size:19px;color:var(--suave);max-width:32em}
+.acoes{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.fatos{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;font-size:14.5px;color:var(--suave);list-style:none}
+.fatos li{display:flex;align-items:center;gap:8px}
+.fatos svg{width:18px;height:18px;stroke:var(--azul);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.arte{position:relative;justify-self:end;width:100%;max-width:470px;aspect-ratio:1/1}
+.arte .disco{position:absolute;inset:6%;border-radius:50%;background:linear-gradient(150deg,#fff 0,var(--ceu) 60%,var(--ceu2) 100%);box-shadow:0 40px 80px -40px rgba(18,58,120,.45)}
+.arte .disco img{position:absolute;inset:16%;width:68%;height:68%;object-fit:contain}
+.arte .anel{position:absolute;inset:0;border-radius:50%;border:1.5px dashed var(--ceu2)}
+.chip{position:absolute;display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--linha);border-radius:999px;padding:10px 16px 10px 10px;font-family:var(--titulo);font-weight:600;font-size:14px;color:var(--marinho);box-shadow:0 14px 30px -16px rgba(18,58,120,.4);white-space:nowrap}
+.chip i{width:30px;height:30px;border-radius:50%;background:var(--ceu);display:grid;place-items:center}
+.chip i svg{width:17px;height:17px;stroke:var(--azul);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.chip.c1{top:9%;left:-4%}.chip.c2{top:44%;right:-6%}.chip.c3{bottom:8%;left:2%}
+.chip.c3 i{background:#fde8e6}.chip.c3 i svg{stroke:var(--alerta)}
+/* faixa nova sede */
+.sede{background:var(--marinho);color:#e3ecf8}
+.sede .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:22px;padding-bottom:22px;flex-wrap:wrap}
+.sede p{display:flex;align-items:center;gap:14px;font-size:15.5px}
+.sede p b{color:#fff;font-family:var(--titulo);font-weight:600}
+.sede .carregando{flex:none;width:120px;height:8px;border-radius:99px;background:rgba(255,255,255,.18);overflow:hidden}
+.sede .carregando:after{content:"";display:block;width:72%;height:100%;background:var(--celeste);border-radius:99px}
+.sede a{margin-left:auto;color:#fff;font-size:14.5px;font-weight:600;text-decoration:none;border-bottom:1px solid var(--celeste)}
+/* seções */
+section{padding:92px 0}
+.cabeca{max-width:660px;margin-bottom:48px}
+h2{font-family:var(--titulo);font-weight:700;font-size:clamp(1.9rem,3.4vw,2.6rem);line-height:1.14;letter-spacing:-.02em;color:var(--marinho);margin-top:12px;text-wrap:balance}
+.cabeca p{color:var(--suave);margin-top:14px;font-size:18px}
+.servicos{background:#fff;border-bottom:1px solid var(--linha)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:var(--fundo);border:1px solid var(--linha);border-radius:var(--r);padding:26px 24px;display:flex;flex-direction:column;gap:10px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--celeste);transform:translateY(-2px)}
+.ico{width:50px;height:50px;border-radius:14px;background:var(--ceu);display:grid;place-items:center;color:var(--azul);flex:none}
+.ico svg{width:27px;height:27px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-family:var(--titulo);font-size:19px;font-weight:600;color:var(--marinho);line-height:1.25;margin-top:6px}
+.card p{font-size:15.5px;color:var(--suave);line-height:1.55}
+.destaque-urg{margin-top:18px;display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center;background:#fff6f5;border:1px solid #f6cdc9;border-radius:var(--r);padding:24px 28px}
+.destaque-urg .ico{background:#fde3e0;color:var(--alerta)}
+.destaque-urg h3{font-family:var(--titulo);font-size:20px;color:#9c2a21;font-weight:600}
+.destaque-urg p{color:#6d4a47;font-size:15.5px}
+/* etapas */
+.etapas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:e;list-style:none}
+.etapa{background:#fff;border:1px solid var(--linha);border-radius:var(--r);padding:26px 24px}
+.etapa:before{counter-increment:e;content:counter(e);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--marinho);color:#fff;font-family:var(--titulo);font-weight:600;margin-bottom:16px}
+.etapa h3{font-family:var(--titulo);font-size:18px;font-weight:600;color:var(--marinho);margin-bottom:6px}
+.etapa p{font-size:15.5px;color:var(--suave)}
+/* urgência */
+.urgencia{background:linear-gradient(160deg,var(--marinho),var(--noite));color:#dfe8f6}
+.urgencia h2{color:#fff}.urgencia h2 em{color:#ff9a91}.urgencia .rotulo{color:#ff9a91}.urgencia .rotulo:before{background:#ff9a91}
+.urgencia .cabeca p{color:#b9c8df}
+.sinais{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;list-style:none}
+.sinais li{border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:18px 20px;font-size:16px;line-height:1.5;display:flex;gap:14px;background:rgba(255,255,255,.03)}
+.sinais li:before{content:"";flex:none;width:8px;height:8px;margin-top:9px;border-radius:50%;background:#ff9a91}
+.urg-acao{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px;margin-top:34px}
+.urg-acao p{font-size:14px;color:#a8b8d2;max-width:36em}
+/* profissional */
+.prof-grade{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:center}
+.retrato{aspect-ratio:4/5;max-width:420px;border-radius:28px;background:linear-gradient(160deg,var(--ceu),#fff);border:1.5px dashed #a9cdee;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:14px;padding:28px;color:var(--azul);font-size:14px;font-weight:500;position:relative}
+.retrato img{width:44%;opacity:.9}
+.retrato:after{content:"";position:absolute;right:-12px;bottom:-12px;width:46%;height:46%;border-radius:28px;background:var(--celeste);opacity:.25;z-index:-1}
+.prof p{color:var(--suave);font-size:17.5px;margin-top:16px}
+.ident{margin-top:24px;padding:18px 22px;border-left:4px solid var(--celeste);background:#fff;border-radius:0 14px 14px 0}
+.ident strong{display:block;font-family:var(--titulo);font-size:20px;color:var(--marinho);font-weight:600}
+.ident span{font-size:14.5px;color:var(--suave)}
+.marcos{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.marcos>span{background:#fff;border:1px solid var(--linha);border-radius:999px;padding:8px 16px;font-size:14px;color:var(--marinho);font-weight:500}
+.confirmar{display:inline-block;font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;background:#fff3d6;color:#8a5a00;border:1px solid #f0d28e;border-radius:6px;padding:1px 7px;margin-left:6px;vertical-align:2px;white-space:nowrap}
+/* local */
+.local{background:#fff;border-top:1px solid var(--linha)}
+.local-grade{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.info{background:var(--fundo);border:1px solid var(--linha);border-radius:24px;padding:34px}
+.info h3{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--azul);margin-bottom:10px}
+.bloco+.bloco{margin-top:26px;padding-top:24px;border-top:1px solid var(--linha)}
+address{font-style:normal;font-size:17.5px;color:var(--texto);line-height:1.55}
+address small{display:block;font-size:14px;color:var(--suave);margin-top:6px}
+table.horas{width:100%;border-collapse:collapse;font-size:16px}
+table.horas td{padding:9px 0;border-bottom:1px solid var(--linha)}
+table.horas td:last-child{text-align:right;color:var(--texto);font-weight:500;font-variant-numeric:tabular-nums}
+table.horas tr:last-child td{border:0}
+.fechado{color:var(--suave)!important;font-weight:400!important}
+.mapa{border-radius:24px;overflow:hidden;position:relative;min-height:340px;display:flex;flex-direction:column;justify-content:flex-end;padding:28px;text-decoration:none;color:var(--marinho)}
+.mapa svg.ruas{position:absolute;inset:0;width:100%;height:100%}
+.mapa .pino{position:absolute;left:50%;top:44%;transform:translate(-50%,-100%);width:46px}
+.mapa .rotulo-mapa{position:relative;background:#fff;border-radius:999px;padding:12px 20px;font-weight:600;font-size:15px;align-self:flex-start;box-shadow:0 10px 30px -12px rgba(18,58,120,.4)}
+.rua{position:absolute;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#7b8aa3}
+/* faq */
+.faq{max-width:820px}
+details{border-bottom:1px solid var(--linha);padding:20px 0}
+summary{cursor:pointer;list-style:none;font-family:var(--titulo);font-size:19px;font-weight:600;color:var(--marinho);display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-weight:500;color:var(--celeste);font-size:26px;line-height:1;transition:transform .2s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{color:var(--suave);margin-top:10px;font-size:16.5px;max-width:42em}
+/* final */
+.final{background:var(--ceu);text-align:center;padding:84px 0}
+.final img{width:84px;margin:0 auto 18px}
+.final h2{margin:0 auto;max-width:17em}
+.final p{color:var(--suave);margin:14px auto 30px;max-width:34em;font-size:18px}
+footer{background:var(--noite);color:#b6c3d9;font-size:14px;padding:44px 0 32px}
+.rodape{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px}
+footer strong{color:#fff;font-weight:600}
+.credito{margin-top:28px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;color:#8fa0bd}
+.credito a{text-decoration:none;color:#d6e2f2}
+/* status aberto/fechado */
+.status{display:inline-flex;align-items:center;gap:7px;font-weight:600;color:var(--marinho)}
+.status:before{content:"";width:8px;height:8px;border-radius:50%;background:#9aa6b8}
+.status.aberto{color:#13804a}.status.aberto:before{background:#1fb35f;box-shadow:0 0 0 4px rgba(31,179,95,.18)}
+.status.fechado-agora{color:#8a5a00}.status.fechado-agora:before{background:#e0a21a}
+/* fases da vida */
+.fases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.fase{background:#fff;border:1px solid var(--linha);border-radius:24px;padding:30px 28px;position:relative;overflow:hidden}
+.fase .idade{display:inline-block;font-size:12.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--azul);background:var(--ceu);border-radius:999px;padding:5px 12px}
+.fase h3{font-family:var(--titulo);font-size:22px;font-weight:700;color:var(--marinho);margin:16px 0 6px}
+.fase>p{font-size:15.5px;color:var(--suave)}
+.fase ul{list-style:none;margin-top:18px;display:grid;gap:10px}
+.fase li{display:flex;gap:10px;font-size:15.5px;line-height:1.45}
+.fase li svg{flex:none;width:20px;height:20px;margin-top:1px;fill:none;stroke:var(--celeste);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.fase .pata{position:absolute;right:-18px;top:-18px;width:110px;height:110px;fill:var(--ceu);opacity:.9}
+.fases-nota{margin-top:22px;font-size:14px;color:var(--suave)}
+/* topo do celular */
+.hero-mob{display:none}
+/* barra fixa do celular */
+.barra{display:none}
+@media (max-width:980px){
+ nav a:not(.botao){display:none}
+ .hero-grade,.prof-grade,.local-grade{grid-template-columns:1fr}
+ .arte{justify-self:center;max-width:400px;margin-top:10px}
+ .cards,.sinais{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .etapas{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .retrato{max-width:360px}
+ .fases{grid-template-columns:1fr}
+}
+@media (max-width:620px){
+ body{font-size:16px}
+ .previa-mais{display:none}
+ .topo{height:66px}
+ .logo img{height:42px}
+ .logo span{display:none}
+ nav .botao span{display:none}
+ nav .botao{padding:11px 14px}
+ .hero{padding:36px 0 56px}
+ .lead{font-size:17.5px}
+ .acoes .botao{width:100%}
+ .arte{display:none}
+ .chip{font-size:12.5px;padding:7px 12px 7px 7px}
+ .chip i{width:24px;height:24px}
+ .chip.c1{left:-2%}.chip.c2{right:-4%}
+ section{padding:64px 0}
+ .cabeca{margin-bottom:34px}
+ .cards,.sinais,.etapas{grid-template-columns:1fr}
+ .card{display:grid;grid-template-columns:46px 1fr;column-gap:16px;row-gap:2px;padding:18px}
+ .card .ico{grid-row:span 2;width:46px;height:46px}
+ .card h3{margin-top:0;font-size:17.5px}
+ .destaque-urg{grid-template-columns:1fr;padding:22px}
+ .destaque-urg .botao{width:100%}
+ .sede p{font-size:14.5px}
+ .sede .carregando{display:none}
+ .info{padding:26px 22px}
+ .mapa{min-height:260px}
+ .hero-mob{display:flex;align-items:center;gap:14px;margin:4px 0 22px;padding:14px;background:#fff;border:1px solid var(--linha);border-radius:20px;box-shadow:0 18px 40px -28px rgba(18,58,120,.45)}
+ .hero-mob img{width:64px;height:64px;flex:none}
+ .hero-mob ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+ .hero-mob li{font-size:12.5px;font-weight:600;color:var(--marinho);background:var(--ceu);border-radius:999px;padding:4px 10px}
+ .hero-mob li.u{background:#fde8e6;color:#9c2a21}
+ .fase{padding:26px 22px}
+ body{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+ .barra{display:grid;grid-template-columns:1.4fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-top:1px solid var(--linha);box-shadow:0 -10px 30px -20px rgba(18,58,120,.5)}
+ .barra .botao{padding:13px 10px;font-size:14.5px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="previa"><b>Prévia</b> criada pela Byte &amp; Forma para o Centro Veterinário Dr. Caio César<span class="previa-mais"> · itens marcados “a confirmar” serão ajustados com vocês</span></div>
+
+<header>
+ <div class="wrap topo">
+  <a class="logo" href="#inicio" aria-label="Centro Veterinário Dr. Caio César, início"><img src="img/logo.png" width="560" height="211" alt="Centro Veterinário"><span><b>Dr. Caio César</b>CRMV 4720</span></a>
+  <nav aria-label="Principal">
+   <a href="#servicos">Serviços</a>
+   <a href="#urgencia">Urgência</a>
+   <a href="#veterinario">Quem atende</a>
+   <a href="#local">Endereço</a>
+   <a class="botao" href="https://wa.me/5587996375116?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20atendimento%20para%20o%20meu%20pet." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4.3-.4.8-1.3a.5.5 0 0 0 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg><span>Agendar</span><span class="sr"> pelo WhatsApp (abre em nova aba)</span></a>
+  </nav>
+ </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+ <div class="wrap hero-grade">
+  <div>
+   <p class="rotulo">Arcoverde · Sertão Pernambucano</p>
+   <h1>Tudo para o seu pet, com <em>quem ama o que faz.</em></h1>
+   <p class="lead">Consultas, cirurgias, exames de imagem, internamento e atendimento de urgência para cães e gatos, com o Dr. Caio César, médico-veterinário.</p>
+   <div class="hero-mob" aria-hidden="true"><img src="img/simbolo.png" width="240" height="240" alt=""><ul><li>Consultas</li><li>Cirurgias</li><li>Raio-x</li><li>Ultrassom</li><li>Vacinas</li><li class="u">Urgência</li></ul></div>
+   <div class="acoes">
+    <a class="botao" href="https://wa.me/5587996375116?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20atendimento%20para%20o%20meu%20pet." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4.3-.4.8-1.3a.5.5 0 0 0 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>Agendar pelo WhatsApp<span class="sr"> (abre em nova aba)</span></a>
+    <a class="botao contorno" href="#servicos">Ver serviços</a>
+   </div>
+   <ul class="fatos">
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Segunda a sábado, 8h às 18h <span class="status" data-status hidden></span></span></li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Centro, Arcoverde (PE)</li>
+   </ul>
+  </div>
+  <div class="arte" aria-hidden="true">
+   <div class="anel"></div>
+   <div class="disco"><img src="img/simbolo.png" width="240" height="240" alt=""></div>
+   <div class="chip c1"><i><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M12 7v10M9 9.5h6M9 12h6M9 14.5h6"/></svg></i>Raio-x</div>
+   <div class="chip c2"><i><svg viewBox="0 0 24 24"><path d="M3 12h3l2-5 3 10 3-7 2 4h5"/></svg></i>Ultrassonografia</div>
+   <div class="chip c3"><i><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></i>Urgência e emergência</div>
+  </div>
+ </div>
+</section>
+
+<div class="sede">
+ <div class="wrap">
+  <p><span class="carregando" aria-hidden="true"></span><span><b>Em breve, novo endereço em Arcoverde.</b> Enquanto isso, o atendimento segue normalmente no endereço atual.</span></p>
+  <a href="#local">Ver endereço atual</a>
+ </div>
+</div>
+
+<section class="servicos" id="servicos">
+ <div class="wrap">
+  <div class="cabeca">
+   <p class="rotulo">Serviços</p>
+   <h2>Da consulta ao internamento, <em>no mesmo lugar.</em></h2>
+   <p>Diagnóstico, tratamento e acompanhamento sem precisar levar o seu pet de um lugar para outro.</p>
+  </div>
+  <div class="cards">
+   <article class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v6a4 4 0 0 0 8 0V3"/><path d="M10 13v2a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="11" r="2"/></svg></div><h3>Consultas</h3><p>Avaliação clínica completa, check-up e orientação sobre alimentação, comportamento e prevenção.</p></article>
+   <article class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 4.5l5 5L9 20H4v-5z"/><path d="M12.5 6.5l5 5"/></svg></div><h3>Clínica médica e cirúrgica</h3><p>Tratamento de doenças e cirurgias, como castração e procedimentos de tecidos moles.</p></article>
+   <article class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3c-2.5 0-4 2-4 4.5 0 3 1.5 4.5 2 8 .3 2.5 1 5.5 2.5 5.5S9.5 17 12 17s3 4 4.5 4 2.2-3 2.5-5.5c.5-3.5 2-5 2-8C21 5 19.5 3 17 3c-2 0-3 1-5 1S9 3 7 3z"/></svg></div><h3>Odontologia pet</h3><p>Limpeza dentária, tratamento de tártaro e cuidados com a saúde bucal do seu pet.</p></article>
+   <article class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M12 7v10M9 9.5h6M9 12h6M9 14.5h6"/></svg></div><h3>Raio-x</h3><p>Imagem na hora para investigar fraturas, problemas no tórax, no abdômen e nas articulações.</p></article>
+   <article class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h3l2-5 3 10 3-7 2 4h5"/></svg></div><h3>Ultrassonografia</h3><p>Exame dos órgãos internos, sem dor, que ajuda a fechar o diagnóstico mais rápido.</p></article>
+   <article class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18V8M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="2"/></svg></div><h3>Internamento</h3><p>Acompanhamento contínuo para pets que precisam de observação, medicação ou recuperação.</p></article>
+   <article class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="3" transform="rotate(-45 12 12)"/><path d="M9.5 9.5l5 5"/></svg></div><h3>Farmácia veterinária</h3><p>Medicamentos para o tratamento indicado, sem sair da clínica.</p></article>
+   <article class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2l4 4M20 4l-9.5 9.5M15 5l4 4M13 7l-8 8 4 4 8-8M5 15l-3 3v4h4l3-3"/></svg></div><h3>Vacinas</h3><p>Vacinação de filhotes e reforços anuais, com a carteirinha sempre em dia.</p></article>
+   <article class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.5 12h-11z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></div><h3>Pet shop</h3><p>Ração, acessórios e itens de higiene para o dia a dia do seu pet. <span class="confirmar">banho e tosa?</span></p></article>
+  </div>
+  <div class="destaque-urg">
+   <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></div>
+   <div><h3>Urgência e emergência</h3><p>Seu pet passou mal, se machucou ou comeu algo que não devia? Chame no WhatsApp e avise que está a caminho.</p></div>
+   <a class="botao urg" href="https://wa.me/5587996375116?text=URG%C3%8ANCIA%3A%20meu%20pet%20precisa%20de%20atendimento.%20Estou%20a%20caminho." target="_blank" rel="noopener">Chamar agora<span class="sr"> pelo WhatsApp (abre em nova aba)</span></a>
+  </div>
+ </div>
+</section>
+
+<section id="como-funciona">
+ <div class="wrap">
+  <div class="cabeca">
+   <p class="rotulo">Como funciona</p>
+   <h2>Do primeiro contato <em>à recuperação.</em></h2>
+  </div>
+  <ol class="etapas">
+   <li class="etapa"><h3>Chame no WhatsApp</h3><p>Conte o que está acontecendo com o seu pet e combine o melhor horário.</p></li>
+   <li class="etapa"><h3>Consulta</h3><p>O Dr. Caio examina o seu pet com calma e explica o que encontrou.</p></li>
+   <li class="etapa"><h3>Exames, se preciso</h3><p>Raio-x e ultrassonografia na própria clínica, sem precisar sair de lá.</p></li>
+   <li class="etapa"><h3>Tratamento</h3><p>Medicação, cirurgia ou internamento, com acompanhamento até a alta.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section class="servicos" id="fases" style="border-top:1px solid var(--linha)">
+ <div class="wrap">
+  <div class="cabeca">
+   <p class="rotulo">Cuidado em cada fase</p>
+   <h2>Cada idade pede <em>um cuidado diferente.</em></h2>
+   <p>Um guia rápido do que acompanhar em cada fase da vida do seu cão ou gato.</p>
+  </div>
+  <div class="fases">
+   <article class="fase"><svg class="pata" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="7" cy="8" rx="2" ry="2.6"/><ellipse cx="12" cy="6" rx="2" ry="2.6"/><ellipse cx="17" cy="8" rx="2" ry="2.6"/><ellipse cx="4.6" cy="12.6" rx="1.8" ry="2.3"/><path d="M12 11c3 0 6 4 6 6.5 0 2-2 2.5-3.5 2-1-.3-1.8-.6-2.5-.6s-1.5.3-2.5.6C8 20 6 19.5 6 17.5 6 15 9 11 12 11z"/></svg><span class="idade">Até 1 ano</span><h3>Filhote</h3><p>A fase de criar a base da saúde.</p><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Vacinas e reforços no calendário certo</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Vermífugo e controle de pulgas e carrapatos</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Orientação sobre castração e alimentação</li></ul></article>
+   <article class="fase"><svg class="pata" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="7" cy="8" rx="2" ry="2.6"/><ellipse cx="12" cy="6" rx="2" ry="2.6"/><ellipse cx="17" cy="8" rx="2" ry="2.6"/><ellipse cx="4.6" cy="12.6" rx="1.8" ry="2.3"/><path d="M12 11c3 0 6 4 6 6.5 0 2-2 2.5-3.5 2-1-.3-1.8-.6-2.5-.6s-1.5.3-2.5.6C8 20 6 19.5 6 17.5 6 15 9 11 12 11z"/></svg><span class="idade">1 a 7 anos</span><h3>Adulto</h3><p>Prevenir é mais simples que tratar.</p><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Check-up anual com o veterinário</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Reforço anual das vacinas</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Cuidado com os dentes e com o peso</li></ul></article>
+   <article class="fase"><svg class="pata" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="7" cy="8" rx="2" ry="2.6"/><ellipse cx="12" cy="6" rx="2" ry="2.6"/><ellipse cx="17" cy="8" rx="2" ry="2.6"/><ellipse cx="4.6" cy="12.6" rx="1.8" ry="2.3"/><path d="M12 11c3 0 6 4 6 6.5 0 2-2 2.5-3.5 2-1-.3-1.8-.6-2.5-.6s-1.5.3-2.5.6C8 20 6 19.5 6 17.5 6 15 9 11 12 11z"/></svg><span class="idade">A partir de 7 anos</span><h3>Idoso</h3><p>Mais atenção para viver bem por mais tempo.</p><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Consultas mais frequentes</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Exames de rotina, como ultrassom e sangue</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Atenção às articulações, à visão e ao apetite</li></ul></article>
+  </div>
+  <p class="fases-nota">As idades são aproximadas e variam com o porte e a espécie. O Dr. Caio indica o acompanhamento ideal para o seu pet.</p>
+ </div>
+</section>
+
+<section class="urgencia" id="urgencia">
+ <div class="wrap">
+  <div class="cabeca">
+   <p class="rotulo">Urgência</p>
+   <h2>Alguns sinais <em>não podem esperar.</em></h2>
+   <p>Se o seu pet apresentar algum destes sinais, procure atendimento veterinário o quanto antes.</p>
+  </div>
+  <ul class="sinais">
+   <li>Dificuldade para respirar ou gengiva muito pálida ou arroxeada.</li>
+   <li>Vômito ou diarreia que não param, principalmente com sangue.</li>
+   <li>Suspeita de envenenamento ou de ter engolido um objeto.</li>
+   <li>Atropelamento, queda ou ferimento com sangramento.</li>
+   <li>Convulsão, desmaio ou muita fraqueza de repente.</li>
+   <li>Barriga inchada e dura, ou tentativa de vomitar sem conseguir.</li>
+  </ul>
+  <div class="urg-acao">
+   <a class="botao urg" href="https://wa.me/5587996375116?text=URG%C3%8ANCIA%3A%20meu%20pet%20precisa%20de%20atendimento.%20Estou%20a%20caminho." target="_blank" rel="noopener">Chamar no WhatsApp agora<span class="sr"> (abre em nova aba)</span></a>
+   <p>Conteúdo informativo. Só a avaliação do médico-veterinário indica o tratamento certo. <span class="confirmar">urgência fora do horário?</span></p>
+  </div>
+ </div>
+</section>
+
+<section id="veterinario">
+ <div class="wrap prof-grade">
+  <div class="retrato"><img src="img/simbolo.png" width="240" height="240" alt="" aria-hidden="true">Espaço para a foto do Dr. Caio César<br>(a partir das fotos da clínica)</div>
+  <div class="prof">
+   <p class="rotulo">Quem atende</p>
+   <h2>Cuidado de perto, <em>do começo ao fim.</em></h2>
+   <p>No Centro Veterinário, quem recebe o seu pet é o Dr. Caio César, médico-veterinário. Cada atendimento tem tempo para examinar com atenção, explicar o diagnóstico e tirar as dúvidas da família.</p>
+   <p>Da consulta de rotina à cirurgia, o acompanhamento é feito pelo mesmo profissional, que já conhece o histórico do seu pet.</p>
+   <div class="marcos"><span>Cães e gatos <span class="confirmar">outras espécies?</span></span><span>Exames na clínica</span><span>Internamento</span></div>
+   <div class="ident"><strong>Dr. Caio César</strong><span>Médico-veterinário · CRMV 4720 <span class="confirmar">UF do CRMV</span></span></div>
+  </div>
+ </div>
+</section>
+
+<section class="local" id="local">
+ <div class="wrap">
+  <div class="cabeca">
+   <p class="rotulo">Endereço e horários</p>
+   <h2>No Centro <em>de Arcoverde.</em></h2>
+  </div>
+  <div class="local-grade">
+   <div class="info">
+    <div class="bloco"><h3>Endereço atual</h3><address>R. Leonardo José Guimarães<br>Centro, Arcoverde (PE)<br>CEP 56506-210<small>Nova sede em breve. O endereço será atualizado aqui assim que mudar.</small></address></div>
+    <div class="bloco"><h3>Horário de atendimento <span class="status" data-status hidden style="margin-left:8px;letter-spacing:0;text-transform:none;font-size:13px"></span></h3>
+     <table class="horas"><tbody>
+      <tr><td>Segunda a sábado</td><td>8h às 18h</td></tr>
+      <tr><td>Domingo</td><td class="fechado">Fechado</td></tr>
+     </tbody></table>
+    </div>
+    <div class="bloco"><h3>Contato</h3><address>WhatsApp: <a href="https://wa.me/5587996375116" target="_blank" rel="noopener">(87) 99637-5116<span class="sr"> (abre em nova aba)</span></a><br>Instagram: <a href="https://www.instagram.com/centroveterinario.arcoverde/" target="_blank" rel="noopener">@centroveterinario.arcoverde<span class="sr"> (abre em nova aba)</span></a></address></div>
+   </div>
+   <a class="mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Centro%20Vet%20Arcoverde%20Dr.%20Caio%20C%C3%A9sar&amp;query_place_id=ChIJ7d97pogbqAcR-gekTmY7F74" target="_blank" rel="noopener">
+    <svg class="ruas" viewBox="0 0 400 340" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="340" fill="#e4eef8"/><g stroke="#f7fafd" stroke-linecap="round"><path d="M-10 240 L420 170" stroke-width="16"/><path d="M140 -10 L190 360" stroke-width="10"/><path d="M-10 80 L420 50" stroke-width="7"/><path d="M310 -10 L270 360" stroke-width="7"/><path d="M-10 315 L420 295" stroke-width="6"/></g><g fill="#d3e3f3"><rect x="20" y="105" width="90" height="60" rx="6"/><rect x="210" y="75" width="50" height="55" rx="6"/><rect x="300" y="195" width="80" height="60" rx="6"/></g></svg>
+    <span class="rua" style="left:7%;top:60%;transform:rotate(-9deg)" aria-hidden="true">R. Leonardo José Guimarães</span><span class="rua" style="right:8%;top:10%" aria-hidden="true">Centro</span>
+    <svg class="pino" viewBox="0 0 40 52" aria-hidden="true"><path d="M20 0a20 20 0 0 1 20 20c0 15-20 32-20 32S0 35 0 20A20 20 0 0 1 20 0z" fill="#123a78"/><circle cx="20" cy="20" r="7" fill="#4aa8e8"/></svg>
+    <span class="rotulo-mapa">Abrir no Google Maps <span aria-hidden="true">↗</span><span class="sr"> (abre em nova aba)</span></span>
+   </a>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="cabeca"><p class="rotulo">Dúvidas frequentes</p><h2>Antes de <em>vir.</em></h2></div>
+  <div class="faq">
+   <details><summary>Preciso agendar ou posso ir direto?</summary><p>O ideal é chamar no WhatsApp antes para combinar o horário e evitar espera. Em caso de urgência, avise que está a caminho. <span class="confirmar">a confirmar</span></p></details>
+   <details><summary>Os exames saem no mesmo dia?</summary><p>Raio-x e ultrassonografia são feitos na própria clínica, o que costuma agilizar o diagnóstico. O prazo de cada exame é informado no atendimento. <span class="confirmar">a confirmar</span></p></details>
+   <details><summary>Quando o filhote deve começar a tomar vacina?</summary><p>Em geral, a vacinação começa nas primeiras semanas de vida, com reforços até completar o protocolo. O Dr. Caio indica o calendário certo para o seu pet na consulta.</p></details>
+   <details><summary>Quais formas de pagamento vocês aceitam?</summary><p>Fale com a equipe pelo WhatsApp para saber as formas de pagamento disponíveis. <span class="confirmar">a confirmar</span></p></details>
+  </div>
+ </div>
+</section>
+
+<section class="final">
+ <div class="wrap">
+  <img src="img/simbolo.png" width="240" height="240" alt="" aria-hidden="true" loading="lazy">
+  <h2>Seu pet em boas mãos, <em>aqui no Sertão.</em></h2>
+  <p>Agende pelo WhatsApp. A equipe responde e combina o melhor horário para você e o seu pet.</p>
+  <a class="botao" href="https://wa.me/5587996375116?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20atendimento%20para%20o%20meu%20pet." target="_blank" rel="noopener">Agendar pelo WhatsApp<span class="sr"> (abre em nova aba)</span></a>
+ </div>
+</section>
+</main>
+
+<div class="barra">
+ <a class="botao" href="https://wa.me/5587996375116?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20atendimento%20para%20o%20meu%20pet." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>Agendar<span class="sr"> pelo WhatsApp (abre em nova aba)</span></a>
+ <a class="botao urg" href="https://wa.me/5587996375116?text=URG%C3%8ANCIA%3A%20meu%20pet%20precisa%20de%20atendimento.%20Estou%20a%20caminho." target="_blank" rel="noopener">Urgência<span class="sr"> pelo WhatsApp (abre em nova aba)</span></a>
+</div>
+
+<footer>
+ <div class="wrap">
+  <div class="rodape">
+   <div><strong>Centro Veterinário Dr. Caio César</strong><br>R. Leonardo José Guimarães · Centro · Arcoverde (PE)<br>WhatsApp (87) 99637-5116 · @centroveterinario.arcoverde</div>
+   <div>Responsável técnico: Dr. Caio César<br>Médico-veterinário · CRMV 4720</div>
+  </div>
+  <div class="credito"><span>© 2026 Centro Veterinário Dr. Caio César</span><a href="https://byteeforma.com.br" target="_blank" rel="noopener">Prévia desenvolvida por <b style="color:#fff;font-weight:600">Byte &amp; Forma</b><span class="sr"> (abre em nova aba)</span></a></div>
+ </div>
+</footer>
+<script>
+(function(){
+ try{
+  var f=new Intl.DateTimeFormat('en-US',{timeZone:'America/Recife',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+  var o={};f.forEach(function(p){o[p.type]=p.value});
+  var dia=o.weekday,h=(+o.hour%24)+(+o.minute)/60;
+  var aberto=dia!=='Sun'&&h>=8&&h<18;
+  var txt=aberto?'Aberto agora':(dia==='Sat'&&h>=18)||dia==='Sun'?'Fechado · abre segunda às 8h':h<8?'Fechado · abre hoje às 8h':'Fechado · abre amanhã às 8h';
+  document.querySelectorAll('[data-status]').forEach(function(el){el.textContent=txt;el.className='status '+(aberto?'aberto':'fechado-agora');el.hidden=false});
+ }catch(e){}
+})();
+</script>
+</body>
+</html>
